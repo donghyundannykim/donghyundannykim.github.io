@@ -1,92 +1,94 @@
 {
   "basics": {
-    "name": "Dong Hyun (Danny) Kim",
-    "label": "Data Scientist",
-    "image": "",
+    "name": "Danny Kim",
     "email": "dannykim0195@gmail.com",
-    "summary": "Data Scientist interested in solving complex business problems",
-    "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
-    },
-    "profiles": [
-      {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
-      }
-    ]
+    "summary": "MBA/MA candidate at Wharton and Lauder with a background in data science, forecasting and product management"
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "url": "https://example.com",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": [
-        "Relativity"
-      ]
+      "name": "Coupang Eats, Seoul",
+      "position": "Senior Data Analyst, Forecast Analytics",
+      "startDate": "2024",
+      "endDate": "2026",
+      "summary": "Demand and rider-supply forecasting for Korea, and operations analytics for the launch in Japan"
+    },
+    {
+      "name": "Mastercard, St. Louis",
+      "position": "Data Scientist, AI Operations",
+      "startDate": "2022",
+      "endDate": "2024",
+      "summary": "Topic modeling of incidents and IT tickets, anomaly detection, and data-center energy analysis"
+    },
+    {
+      "name": "FamePick, Redwood City",
+      "position": "Product Manager",
+      "startDate": "2020",
+      "endDate": "2021",
+      "summary": "Product roadmap and launch for creator tools"
     }
   ],
-  "volunteer": [],
   "education": [
     {
-      "institution": "Masters of Science in Computer Science",
-      "studyType": "Washington University in St. Louis",
-      "startDate": "2020.01",
-      "endDate": "2021.12",
-      "score": "4.0",
-      "courses": [
-        "Computer Science"
-      ]
+      "institution": "The Wharton School and the Lauder Institute, University of Pennsylvania",
+      "studyType": "MBA and MA in International Studies",
+      "area": "Finance, AI for Business",
+      "startDate": "2026",
+      "endDate": "2028",
+      "courses": []
     },
     {
-      "institution": "Bachelor of Arts (Honors)",
-      "studyType": "Washington University in St. Louis",
-      "startDate": "2013.08",
-      "endDate": "2020.05",
-      "score": "3.82",
-      "courses": [
-        "Computer Science",
-        "Political Science",
-        "Business (Accounting)"
-      ]
+      "institution": "Washington University in St. Louis",
+      "studyType": "MS",
+      "area": "Computer Science",
+      "startDate": "2020",
+      "endDate": "2021",
+      "courses": []
     },
     {
-      "institution": "High School Diploma",
-      "studyType": "Blair Academy",
-      "startDate": "2010.08",
-      "endDate": "2013.05"    }
-  ],
-
-
-  "awards": [
-    {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "institution": "Washington University in St. Louis",
+      "studyType": "BA",
+      "area": "Political Science and Accounting, minor in Computer Science",
+      "startDate": "2013",
+      "endDate": "2020",
+      "courses": []
     }
   ],
-  "certificates": [],
-  "publications": [],
-  "skills": [],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python",
+        "R",
+        "SQL",
+        "Java"
+      ]
+    },
+    {
+      "name": "Data and ML",
+      "keywords": [
+        "scikit-learn, XGBoost, LightGBM",
+        "TensorFlow, YOLO",
+        "Airflow, Spark, Kafka",
+        "Tableau, Splunk, Power BI"
+      ]
+    }
+  ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker"
+      "language": "Korean",
+      "fluency": "Native"
     },
     {
       "language": "English",
       "fluency": "Fluent"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    },
+    {
+      "language": "Chinese",
+      "fluency": "Basic"
     }
-  ],
-  "interests": [],
-  "references": [],
-  "projects": []
+  ]
 }
