@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Danny Kim</title>
 <meta name="description" content="Danny Kim. Forecasting and AI for operations teams at Coupang Eats and Mastercard, now at Wharton and the Lauder Institute.">
-<meta property="og:title" content="Danny Kim: data, AI and product portfolio">
+<meta property="og:title" content="Danny Kim: portfolio">
 <meta property="og:description" content="Forecasting and AI for operations teams at Coupang Eats and Mastercard, now at Wharton and the Lauder Institute.">
 <meta property="og:url" content="https://donghyundannykim.github.io/portfolio/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -25,29 +25,34 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
 .side nav a,.side .out a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--soft)}
 .side nav a:hover,.side .out a:hover{color:var(--ink)}
 .side nav a[aria-current]{background:var(--wash);color:var(--teal);font-weight:600}
-.side .out{margin-top:auto}
+.side .out{margin-top:auto}.side .out a{justify-content:space-between}
 main{margin-left:224px;padding:56px clamp(20px,4.5vw,72px) 0;max-width:1320px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,4vw,64px);padding-bottom:56px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:clamp(28px,4vw,64px);padding-bottom:56px}
 .hero .where{color:var(--soft)}
 h1{font-size:clamp(34px,4.4vw,52px);line-height:1.06;letter-spacing:-.03em;font-weight:600;margin:14px 0 20px;text-wrap:balance}
-.hero .intro{font-size:18px;color:var(--soft);max-width:56ch}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:26px 0}
-.chips li{border:1px solid var(--line);border-radius:6px;padding:5px 11px;font-size:14px;color:var(--soft)}
+.hero .intro{font-size:18px;color:var(--soft);max-width:56ch;text-wrap:pretty}
+.hero .intro+.intro{margin-top:10px}.hero .btns{margin-top:30px}
+.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
 .btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .glance{border-left:1px solid var(--line);padding-left:clamp(20px,2.4vw,36px);display:grid;gap:24px;align-content:start}
 .glance h2{font-size:14px;font-weight:500;color:var(--soft)}
 .glance p{font-weight:600;line-height:1.35}.glance small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
-.mail{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.mail button{font:inherit;font-size:14px;min-height:32px;padding:0 10px;border-radius:6px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.roles{list-style:none;display:grid;gap:5px;margin-top:3px}.roles li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px;line-height:1.35}.roles strong{font-weight:600}.roles span{font-size:14px;color:var(--soft)}
+.contact{border-top:1px solid var(--line);padding-top:20px}
+.row{display:flex;align-items:center;gap:6px;min-height:40px}.row a{flex:1;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;font-size:15px;font-weight:500;text-decoration:none}.row a:hover{color:var(--teal)}
+.row button{width:36px;height:36px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer;padding:0}.row button:hover{color:var(--teal);border-color:currentColor}
 .job{border-top:1px solid var(--line);padding:44px 0 60px}
 .job>header{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:start}
 .mark{width:52px;height:52px;border-radius:12px;background:var(--wash);color:var(--teal);display:grid;place-items:center;font-size:24px;font-weight:700}
+#coupang .mark{background:light-dark(#e1f0fc,#12304a);color:light-dark(#0b62a3,#83c5f7)}#mastercard .mark{background:light-dark(#fdecdf,#43281a);color:light-dark(#ad420b,#ffab7c)}#famepick .mark{background:light-dark(#f2eafb,#33244b);color:light-dark(#7040a4,#cdaaf5)}
 .job h2{font-size:28px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
 .sort{font-size:14px;color:var(--soft)}.job header div p:last-child{color:var(--soft);margin-top:4px;max-width:62ch}
 .role{text-align:right;color:var(--soft);font-size:14px;line-height:1.7}.role strong{color:var(--ink);font-weight:600}
 .tabs{display:flex;gap:26px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:24px;scrollbar-width:none}
+@media(min-width:701px){#code .tabs{flex-wrap:wrap;gap:0 26px}}
 .tabs button{flex:none;font:inherit;font-weight:500;color:var(--soft);background:none;border:0;border-bottom:3px solid transparent;padding:0;min-height:48px;cursor:pointer}
 .tabs button:hover{color:var(--ink)}
 .tabs [aria-selected=true]{color:var(--teal);font-weight:600;border-color:var(--teal)}
@@ -80,13 +85,13 @@ figcaption{font-weight:600;padding-bottom:12px;margin-bottom:16px;border-bottom:
 .axis{font-size:13px;color:var(--soft);margin-top:10px}
 .cases{list-style:none}.cases li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding:9px 0;border-top:1px solid var(--line)}.cases li:first-child{border:0;padding-top:0}
 .cases a{font-weight:600;text-underline-offset:4px;text-decoration-color:var(--quiet)}.cases span{color:var(--soft);font-size:15px}
-.wall{display:grid;gap:8px}.wall img{width:100%;border-radius:6px}
+.pitch{width:100%;border-radius:6px}.wall{display:grid;gap:8px}.wall img{width:100%;border-radius:6px}
 .more{border-top:1px solid var(--line);padding:44px 0 56px}.more h2{font-size:28px;letter-spacing:-.02em;font-weight:600;margin-bottom:18px}
 .more ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
 .more li{border-top:1px solid var(--line);padding:16px 0}.more strong{display:block;font-weight:600}.more span{color:var(--soft)}
 .end{background:var(--wash);margin-left:224px;padding:44px clamp(20px,4.5vw,72px)}
 .end h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;font-weight:600;line-height:1.15;margin-bottom:18px}
-@media(max-width:1060px){.cols{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr) 250px}}
+@media(max-width:1060px){.cols{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr) 296px;gap:28px}}
 @media(max-width:860px){
 html{scroll-padding-top:76px}
 .side{position:sticky;top:0;z-index:5;width:auto;flex-direction:row;align-items:center;gap:14px;padding:8px 16px;border-right:0;border-bottom:1px solid var(--line)}
@@ -94,34 +99,42 @@ html{scroll-padding-top:76px}
 .side nav{display:flex;overflow-x:auto;scrollbar-width:none}.side nav a{flex:none}
 main,.end{margin-left:0}main{padding-top:32px}
 .job>header{grid-template-columns:52px minmax(0,1fr)}.role{grid-column:2;text-align:left}}
-@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.glance{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 18px}.glance .wide{grid-column:1/-1}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.glance{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;gap:22px}
 .more ul,.cases li{grid-template-columns:minmax(0,1fr)}.cases li{gap:0}.matrix{font-size:13px;border-spacing:3px}figure{padding:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.side,.tabs,.btns,.mail button{display:none}main,.end{margin:0}.panel[hidden]{display:block}.job,.panel,figure{break-inside:avoid}}
+@media print{.side,.tabs,.btns,.row button{display:none}main,.end{margin:0}.panel[hidden]{display:block}.job,.panel,figure{break-inside:avoid}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-out" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></symbol>
+<symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v10M3.8 8.8 8 13l4.2-4.2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1.6"/><path d="M10.5 5.5V4.1a1.6 1.6 0 0 0-1.6-1.6H4.1a1.6 1.6 0 0 0-1.6 1.6v4.8a1.6 1.6 0 0 0 1.6 1.6h1.4"/></symbol>
+<symbol id="i-check" viewBox="0 0 16 16"><path d="m3 8.6 3.3 3.3L13 5"/></symbol>
+</defs></svg>
 <aside class="side">
-  <a class="logo" href="#about">danny</a>
-  <p>Data, AI and product<br>Portfolio, 2026</p>
-  <nav aria-label="Sections"><a href="#about">About me</a><a href="#coupang">Coupang Eats</a><a href="#mastercard">Mastercard</a><a href="#famepick">FamePick</a><a href="#code">Public code</a></nav>
-  <div class="out"><a href="https://www.linkedin.com/in/dannykim0124">LinkedIn</a><a href="https://github.com/donghyundannykim">GitHub</a></div>
+  <a class="logo" href="#about">Danny</a>
+  <p>Portfolio, 2026</p>
+  <nav aria-label="Sections"><a href="#about">About me</a><a href="#coupang">Coupang Eats</a><a href="#mastercard">Mastercard</a><a href="#famepick">FamePick</a><a href="#code">Personal projects</a></nav>
+  <div class="out"><a href="https://www.linkedin.com/in/dannykim0124/">LinkedIn<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://github.com/donghyundannykim">GitHub<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
 </aside>
 <main>
   <section id="about" class="hero">
     <div>
       <p class="where">Danny Kim, Philadelphia</p>
       <h1>I build forecasts that people can act on in time</h1>
-      <p class="intro">I led demand forecasting at Coupang Eats, worked as a data scientist at Mastercard, and started out in product at a California startup. Now I am at Wharton and the Lauder Institute, studying finance and AI for business.</p>
-      <ul class="chips"><li>Forecasting</li><li>Causal inference</li><li>Natural language processing</li><li>Product</li><li>Operations in Korea and Japan</li></ul>
-      <div class="btns"><a class="btn" href="#coupang">See the work</a><a class="btn alt" href="https://github.com/donghyundannykim">Open my GitHub</a></div>
+      <p class="intro">From a California startup to demand forecasting at Coupang Eats, I use data and AI to solve operations problems.</p>
+      <p class="intro">Today, I’m an MBA and MA student at Wharton and the Lauder Institute.</p>
+      <div class="btns"><a class="btn" href="#coupang">See the work<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a><a class="btn alt" href="https://github.com/donghyundannykim">Open my GitHub<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
     </div>
     <div class="glance">
       <div><h2>Now</h2><p>MBA and MA, class of 2028<small>Wharton and the Lauder Institute</small></p></div>
-      <div><h2>Before</h2><p>Coupang Eats, Mastercard, FamePick<small>Forecasting, data science, product</small></p></div>
-      <div><h2>Trained in</h2><p>Computer science<small>M.S., Washington University in St. Louis</small></p></div>
-      <div><h2>Languages</h2><p>Korean and English<small>Intermediate Spanish, basic Chinese</small></p></div>
-      <div class="wide"><h2>Contact</h2><div class="mail"><a href="mailto:dannyk@wharton.upenn.edu">dannyk@wharton.upenn.edu</a><button type="button" id="copy">Copy</button></div></div>
+      <div><h2>Before</h2><ul class="roles"><li><strong>Coupang Eats</strong> <span>Senior Data Analyst</span></li><li><strong>Mastercard</strong> <span>Data Scientist</span></li><li><strong>FamePick</strong> <span>Product Manager</span></li></ul></div>
+      <div><h2>Education</h2><p>Washington University in St. Louis<small>M.S. in Computer Science</small></p></div>
+      <div class="contact"><h2>Contact</h2>
+        <div class="row"><a href="mailto:dannyk@wharton.upenn.edu">dannyk@wharton.upenn.edu<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a><button type="button" id="copy" aria-label="Copy email address" title="Copy email address"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></button></div>
+        <div class="row"><a href="https://www.linkedin.com/in/dannykim0124/">LinkedIn<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        <span class="sr" role="status" id="copied"></span></div>
     </div>
   </section>
   <section id="coupang" class="job">
@@ -209,9 +222,9 @@ main,.end{margin-left:0}main{padding-top:32px}
   </section>
   <section id="code" class="job">
     <header><span class="mark" aria-hidden="true">{ }</span>
-      <div><p class="sort">Projects you can open and run</p><h2>Public code</h2><p>Work projects stay private, so these show how I work.</p></div>
-      <p class="role"><strong>Personal projects</strong><br>2023 to 2026</p></header>
-    <div class="tabs" role="tablist" aria-label="Public code projects"><button type="button" role="tab" id="tab-code-fraud" aria-controls="code-fraud">Fraud detection</button><button type="button" role="tab" id="tab-code-cases" aria-controls="code-cases">Seven business cases</button><button type="button" role="tab" id="tab-code-cracks" aria-controls="code-cracks">Crack inspection</button><button type="button" role="tab" id="tab-code-crypto" aria-controls="code-crypto">Crypto volatility</button><button type="button" role="tab" id="tab-code-delivery" aria-controls="code-delivery">Korean delivery data</button></div>
+      <div><p class="sort">Outside of work</p><h2>Personal projects</h2><p>Work projects stay private, so these show how I work.</p></div>
+      <p class="role"><strong>Code on GitHub</strong><br>2020 to 2026</p></header>
+    <div class="tabs" role="tablist" aria-label="Personal projects projects"><button type="button" role="tab" id="tab-code-fraud" aria-controls="code-fraud">Fraud detection</button><button type="button" role="tab" id="tab-code-cases" aria-controls="code-cases">Seven business cases</button><button type="button" role="tab" id="tab-code-cracks" aria-controls="code-cracks">Crack inspection</button><button type="button" role="tab" id="tab-code-crypto" aria-controls="code-crypto">Crypto volatility</button><button type="button" role="tab" id="tab-code-delivery" aria-controls="code-delivery">Korean delivery data</button><button type="button" role="tab" id="tab-code-soccer" aria-controls="code-soccer">Soccer heatmap</button><button type="button" role="tab" id="tab-code-approval" aria-controls="code-approval">COVID-19 and approval</button><button type="button" role="tab" id="tab-code-more" aria-controls="code-more">Coursework and this site</button></div>
       <article class="panel" id="code-fraud" role="tabpanel" aria-labelledby="tab-code-fraud">
         <p class="kick">Machine learning</p>
         <h3>Pricing the mistakes, not just counting them</h3>
@@ -252,6 +265,30 @@ main,.end{margin-left:0}main{padding-top:32px}
           <figure><figcaption>Orders by hour, Busan, October 2022</figcaption><svg class="chart" data-chart="hours" role="img" aria-label="Orders peak between 5 and 8 pm"></svg></figure>
         </div>
       </article>
+      <article class="panel" id="code-soccer" role="tabpanel" aria-labelledby="tab-code-soccer">
+        <p class="kick">Data from GPS</p>
+        <h3>Seeing where a player spent the match</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>standard pitch every track is fitted to</dt><dd><strong>105 × 68 m</strong></dd></div></dl><h4>What</h4><p>Turns the GPS track from a phone or watch into a heatmap of the pitch.</p><h4>Why</h4><p>A heatmap drawn over a real map gives away where you play. This one keeps only positions on the pitch, so it can be shared.</p><h4>How</h4><p>Uses the four corner flags to fit the track to the pitch, drops points no player could reach, and counts seconds instead of points.</p></div>
+          <figure><figcaption>A simulated right midfielder</figcaption><img class="pitch" src="pitch.png" alt="Heatmap of a pitch, darkest on the right side just past the halfway line" width="1004" height="710"><p class="note">The match shown is simulated.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-approval" role="tabpanel" aria-labelledby="tab-code-approval">
+        <p class="kick">Dashboard</p>
+        <h3>Did approval fall as the first wave spread?</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>states with a strong link</dt><dd><strong>43 of 50</strong></dd></div><div><dt>daily state records</dt><dd><strong>2,976</strong></dd></div></dl><h4>What</h4><p>An R dashboard that puts COVID-19 cases next to the president’s net approval in each state, from January to April 2020.</p><h4>How</h4><p>Built by a team of three in a WashU class. I worked on the county case data and the dashboard’s text.</p><h4>Result</h4><p>Net approval fell as cases rose in all 50 states. Both moved steadily over the same weeks, so this does not show that one caused the other.</p><p><a class="go" href="https://github.com/donghyundannykim/PDS_Team_Alpha">See the code on GitHub</a></p></div>
+          <figure><figcaption>Correlation of net approval with cases, one dot per state</figcaption><svg class="chart" data-chart="approval" role="img" aria-label="43 of 50 states have a correlation of minus 0.8 or stronger. Texas is the weakest at minus 0.05."></svg></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-more" role="tabpanel" aria-labelledby="tab-code-more">
+        <p class="kick">More code</p>
+        <h3>The rest of my GitHub</h3>
+        <div class="cols">
+          <div class="words"><h4>What</h4><p>Two R problem sets from a political data science class at WashU, kept as I submitted them in 2020, and the source of this website.</p></div>
+          <figure><figcaption>More repositories</figcaption><ul class="cases"><li><a href="https://github.com/donghyundannykim/PDS-PS2">Problem set 2</a><span>R basics, from loops to functions</span></li><li><a href="https://github.com/donghyundannykim/PDS-PS3">Problem set 3</a><span>Charts, joins and text analysis in R</span></li><li><a href="https://github.com/donghyundannykim/donghyundannykim.github.io">This website</a><span>The pages you are reading</span></li></ul></figure>
+        </div>
+      </article>
   </section>
   <section class="more" id="education">
     <h2>Education and service</h2>
@@ -265,7 +302,7 @@ main,.end{margin-left:0}main{padding-top:32px}
 </main>
 <footer class="end">
   <h2>Want to talk about a project?</h2>
-  <div class="btns"><a class="btn" href="mailto:dannyk@wharton.upenn.edu">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/dannykim0124">Find me on LinkedIn</a></div>
+  <div class="btns"><a class="btn" href="mailto:dannyk@wharton.upenn.edu">Email me<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a><a class="btn alt" href="https://www.linkedin.com/in/dannykim0124/">Find me on LinkedIn<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
 </footer>
 <script>
 {
@@ -284,7 +321,9 @@ const follow=()=>{let k=0;spots.forEach((s,i)=>{if(s.getBoundingClientRect().top
   links.forEach((a,i)=>{if(i===k){if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.offsetLeft-20})}}else a.removeAttribute('aria-current')})};
 addEventListener('scroll',follow,{passive:true});follow();
 const copy=document.getElementById('copy');
-copy.onclick=async()=>{try{await navigator.clipboard.writeText('dannyk@wharton.upenn.edu');copy.textContent='Copied'}catch{copy.textContent='Select it to copy'}setTimeout(()=>copy.textContent='Copy',2000)};
+copy.onclick=async()=>{const say=document.getElementById('copied'),use=copy.querySelector('use');let ok=true;try{await navigator.clipboard.writeText('dannyk@wharton.upenn.edu')}catch{ok=false}
+say.textContent=ok?'Email address copied':'Copying is blocked here, select the address instead';copy.title=say.textContent;if(ok)use.setAttribute('href','#i-check');
+setTimeout(()=>{use.setAttribute('href','#i-copy');say.textContent='';copy.title='Copy email address'},2000)};
 
 // Charts, drawn at the size they are shown.
 const T=(x,y,s,o='')=>`<text x="${x}" y="${y}" ${o}>${s}</text>`,L=(a,b,c,d,o)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" ${o}/>`,path=(p,o)=>`<path d="M${p.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')}" ${o}/>`;
@@ -293,6 +332,7 @@ const past=[52,55,53,58,60,59,63,66,65,70],next=[70,78,88,99,107],riders=[64,65,
 const traffic=[50,53,49,52,55,58,54,57,60,58,61,59,56,58,31,24,27,52,55,53],mid=traffic.map((v,i)=>50+7*Math.sin(i/19*Math.PI)+1);
 const coins=[36.2,38,46.5,46.8,49.7,59.3,63,63.1,64.2,65.4,68.2,68.9,70.8,71.9,72.2,74,75,79.1,79.5,80.3,85.1,85.4,88.1,88.3,90.3,91.4,91.6,97.4,99.2,104.3,104.5,105.5,112.4,115.9,123.6,347.6];
 const hours=[.8,.3,.1,0,0,0,0,0,.4,1.2,3.1,7.3,7.6,5.7,4.1,3.8,5.9,12.8,16.3,11.5,7.6,5.6,3.9,2];
+const corr=[-.982,-.97,-.969,-.967,-.966,-.953,-.947,-.946,-.943,-.943,-.938,-.937,-.933,-.929,-.924,-.923,-.921,-.92,-.9,-.898,-.893,-.89,-.89,-.89,-.885,-.883,-.883,-.88,-.865,-.857,-.857,-.848,-.847,-.843,-.838,-.836,-.835,-.835,-.82,-.815,-.815,-.814,-.806,-.775,-.768,-.7996,-.679,-.559,-.3,-.052];
 const draw={
   forecast(w,h){const x=i=>i*(w-4)/13+2,y=v=>h-30-(v-40)*(h-70)/75,f=next.map((v,i)=>[x(i+9),y(v)]),r=riders.map((v,i)=>[x(i),y(v)]);
     const gap=[[x(10),y(78)],...f.slice(2),...r.slice(10).reverse()];
@@ -306,6 +346,9 @@ const draw={
   fraud:bars([['LightGBM',37666,1],['XGBoost',37753],['Random forest',37834],['Discriminant',78384],['Do nothing',82574]],82574,104,v=>'$'+v.toLocaleString('en-US')),
   coins(w,h){const x=v=>4+v*(w-16)/360,m=h*.5;let used=[];
     return coins.map(v=>{let k=0;while(used.some(([a,b])=>b===k&&Math.abs(a-x(v))<13))k=k>0?-k:1-k;used.push([x(v),k]);return `<circle cx="${x(v)}" cy="${m+k*13}" r="5.5" fill="var(--quiet)"/>`}).join('')+`<circle cx="${x(44.7)}" cy="${m}" r="8" fill="var(--teal)"/>`+L(x(44.7),m-12,x(44.7),44,'stroke="var(--teal)"')+T(x(44.7),36,'Bitcoin 45%','class="b"')+L(x(79.3),m+44,x(79.3),h-52,'stroke="var(--quiet)"')+T(x(79.3),h-38,'Median of the others 79%')+T(x(347.6),m-16,'Pepe 348%','text-anchor="end"')+[0,100,200,300].map(v=>T(x(v),h-4,v+'%',v?'text-anchor="middle"':'')).join('')},
+  approval(w,h){const b=(w-20)/20,r=Math.min(6.5,b/2-1.5),d=2*r+1.5,x=v=>10+(v+1)*(w-20),y=h-44,n={};
+    return corr.map(v=>{const k=Math.min(19,Math.floor((v+1)/.05)),c=n[k]=(n[k]||0)+1;return `<circle cx="${10+(k+.5)*b}" cy="${y-(c-1)*d}" r="${r}" fill="var(${v<=-.8?'--teal':'--quiet'})"/>`}).join('')
+    +L(4,y+r+4,w-4,y+r+4,'stroke="var(--line)"')+T(x(-.79)+4,y-8*d,'43 states at −0.8','class="b"')+T(x(-.79)+4,y-8*d+19,'or stronger','class="b"')+T(w-6,y-r-9,'Texas −0.05','text-anchor="end"')+T(x(-.275),y-r-(w<430?28:9),'Nebraska −0.30','text-anchor="middle"')+[[-1,'−1'],[-.8,'−0.8'],[-.6,'−0.6'],[-.4,'−0.4'],[-.2,'−0.2'],[0,'0']].map(([v,t])=>T(x(v),h-8,t,'text-anchor="middle"')).join('')},
   hours(w,h){const s=w/24;return hours.map((v,i)=>{const on=i>16&&i<20,b=v*(h-60)/16.3;return `<rect x="${i*s+1}" y="${h-26-b}" width="${s-2}" height="${b}" rx="2" fill="var(${on?'--teal':'--quiet'})"/>`}).join('')+T(s*18.5,20,'41% of orders','text-anchor="middle" class="b"')+[[0,'12 am'],[6,'6 am'],[12,'12 pm'],[18,'6 pm']].map(([i,t])=>T(i*s+s/2,h-6,t,i?'text-anchor="middle"':'')).join('')}
 };
 const ro=new ResizeObserver(all=>{for(const {target:t} of all){const w=t.clientWidth,h=t.clientHeight;if(w)t.innerHTML=draw[t.dataset.chart](w,h)}});
