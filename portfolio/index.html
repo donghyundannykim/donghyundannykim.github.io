@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Danny Kim</title>
+<meta name="description" content="Danny Kim. Forecasting and AI for operations teams at Coupang Eats and Mastercard, now at Wharton and the Lauder Institute.">
+<meta property="og:title" content="Danny Kim: data, AI and product portfolio">
+<meta property="og:description" content="Forecasting and AI for operations teams at Coupang Eats and Mastercard, now at Wharton and the Lauder Institute.">
+<meta property="og:url" content="https://donghyundannykim.github.io/portfolio/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1517);--side:light-dark(#f3f7f7,#131c1f);--ink:light-dark(#142023,#eaf1f1);--soft:light-dark(#52646a,#a3b4b8);--line:light-dark(#dbe4e5,#2a383c);--teal:light-dark(#08707f,#5cc7d4);--wash:light-dark(#e2f2f3,#17343a);--quiet:light-dark(#b4c2c5,#4c5f64);--warm:light-dark(#c4481c,#ff9166)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,dl,dd,figure,ul{margin:0;padding:0}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+.side{position:fixed;inset:0 auto 0 0;width:224px;background:var(--side);border-right:1px solid var(--line);padding:36px 20px 24px;display:flex;flex-direction:column}
+.side .logo{font-size:38px;font-weight:700;letter-spacing:-.04em;line-height:1;text-decoration:none;padding-inline:8px}
+.side p{color:var(--soft);font-size:14px;margin:12px 8px 40px}
+.side nav a,.side .out a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--soft)}
+.side nav a:hover,.side .out a:hover{color:var(--ink)}
+.side nav a[aria-current]{background:var(--wash);color:var(--teal);font-weight:600}
+.side .out{margin-top:auto}
+main{margin-left:224px;padding:56px clamp(20px,4.5vw,72px) 0;max-width:1320px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(28px,4vw,64px);padding-bottom:56px}
+.hero .where{color:var(--soft)}
+h1{font-size:clamp(34px,4.4vw,52px);line-height:1.06;letter-spacing:-.03em;font-weight:600;margin:14px 0 20px;text-wrap:balance}
+.hero .intro{font-size:18px;color:var(--soft);max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:26px 0}
+.chips li{border:1px solid var(--line);border-radius:6px;padding:5px 11px;font-size:14px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.glance{border-left:1px solid var(--line);padding-left:clamp(20px,2.4vw,36px);display:grid;gap:24px;align-content:start}
+.glance h2{font-size:14px;font-weight:500;color:var(--soft)}
+.glance p{font-weight:600;line-height:1.35}.glance small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.mail{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mail button{font:inherit;font-size:14px;min-height:32px;padding:0 10px;border-radius:6px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.job{border-top:1px solid var(--line);padding:44px 0 60px}
+.job>header{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:start}
+.mark{width:52px;height:52px;border-radius:12px;background:var(--wash);color:var(--teal);display:grid;place-items:center;font-size:24px;font-weight:700}
+.job h2{font-size:28px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
+.sort{font-size:14px;color:var(--soft)}.job header div p:last-child{color:var(--soft);margin-top:4px;max-width:62ch}
+.role{text-align:right;color:var(--soft);font-size:14px;line-height:1.7}.role strong{color:var(--ink);font-weight:600}
+.tabs{display:flex;gap:26px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:24px;scrollbar-width:none}
+.tabs button{flex:none;font:inherit;font-weight:500;color:var(--soft);background:none;border:0;border-bottom:3px solid transparent;padding:0;min-height:48px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs [aria-selected=true]{color:var(--teal);font-weight:600;border-color:var(--teal)}
+.tabs :focus-visible{outline-offset:-3px}
+.panel{padding-top:32px}.panel[hidden]{display:none}
+.kick{font-size:14px;color:var(--soft)}
+h3{font-size:clamp(22px,2.4vw,28px);line-height:1.2;letter-spacing:-.02em;font-weight:600;margin:2px 0 22px;text-wrap:balance}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,3vw,44px);align-items:start}
+.nums{display:flex;flex-wrap:wrap;gap:14px 28px;background:var(--side);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.nums strong{font-size:30px;line-height:1.1;letter-spacing:-.02em;font-weight:600;color:var(--teal);white-space:nowrap}
+.nums dt{font-size:14px;color:var(--soft);line-height:1.35;max-width:20ch}
+h4{font-size:14px;font-weight:600;margin-top:18px}.words h4+p{color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:600;color:var(--teal);text-underline-offset:4px}
+figure{border:1px solid var(--line);border-radius:12px;padding:18px 20px 20px}
+figcaption{font-weight:600;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}.call{margin-top:14px}
+.chart{display:block;width:100%;height:280px;overflow:visible}
+.chart text{font:13px "Hanken Grotesk",system-ui,sans-serif;fill:var(--soft)}.chart .b{fill:var(--ink);font-weight:600}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.7vw,9px)}
+.dots i,.vcs i{aspect-ratio:1;border-radius:50%;background:var(--line)}.dots .on,.vcs .on{background:var(--teal)}
+.vcs{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;max-width:360px}
+.gantt{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;font-size:14px;color:var(--soft)}
+.gantt b{height:30px;border-radius:0 6px 6px 0}.plan{background:var(--quiet)}.real{background:var(--teal);width:72%}
+.who{list-style:none;margin-top:16px;color:var(--soft)}.who li{border-top:1px solid var(--line);padding:10px 0}.who strong{color:var(--ink);font-weight:600}
+.matrix{width:100%;border-spacing:4px;border-collapse:separate;table-layout:fixed;font-size:14px}
+.matrix th{font-weight:500;color:var(--soft);font-size:13px;text-align:center}.matrix th[scope=row]{text-align:left}
+.matrix tbody td{height:46px;text-align:center;border-radius:6px;background:color-mix(in srgb,var(--teal) calc(var(--s)*42%),var(--side))}
+.matrix tbody .hot{background:var(--warm);color:var(--bg);font-weight:700}
+.axis{font-size:13px;color:var(--soft);margin-top:10px}
+.cases{list-style:none}.cases li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding:9px 0;border-top:1px solid var(--line)}.cases li:first-child{border:0;padding-top:0}
+.cases a{font-weight:600;text-underline-offset:4px;text-decoration-color:var(--quiet)}.cases span{color:var(--soft);font-size:15px}
+.wall{display:grid;gap:8px}.wall img{width:100%;border-radius:6px}
+.more{border-top:1px solid var(--line);padding:44px 0 56px}.more h2{font-size:28px;letter-spacing:-.02em;font-weight:600;margin-bottom:18px}
+.more ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+.more li{border-top:1px solid var(--line);padding:16px 0}.more strong{display:block;font-weight:600}.more span{color:var(--soft)}
+.end{background:var(--wash);margin-left:224px;padding:44px clamp(20px,4.5vw,72px)}
+.end h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;font-weight:600;line-height:1.15;margin-bottom:18px}
+@media(max-width:1060px){.cols{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr) 250px}}
+@media(max-width:860px){
+html{scroll-padding-top:76px}
+.side{position:sticky;top:0;z-index:5;width:auto;flex-direction:row;align-items:center;gap:14px;padding:8px 16px;border-right:0;border-bottom:1px solid var(--line)}
+.side .logo{font-size:24px;padding:0;flex:none}.side p,.side .out{display:none}
+.side nav{display:flex;overflow-x:auto;scrollbar-width:none}.side nav a{flex:none}
+main,.end{margin-left:0}main{padding-top:32px}
+.job>header{grid-template-columns:52px minmax(0,1fr)}.role{grid-column:2;text-align:left}}
+@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.glance{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 18px}.glance .wide{grid-column:1/-1}
+.more ul,.cases li{grid-template-columns:minmax(0,1fr)}.cases li{gap:0}.matrix{font-size:13px;border-spacing:3px}figure{padding:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.side,.tabs,.btns,.mail button{display:none}main,.end{margin:0}.panel[hidden]{display:block}.job,.panel,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<aside class="side">
+  <a class="logo" href="#about">danny</a>
+  <p>Data, AI and product<br>Portfolio, 2026</p>
+  <nav aria-label="Sections"><a href="#about">About me</a><a href="#coupang">Coupang Eats</a><a href="#mastercard">Mastercard</a><a href="#famepick">FamePick</a><a href="#code">Public code</a></nav>
+  <div class="out"><a href="https://www.linkedin.com/in/dannykim0124">LinkedIn</a><a href="https://github.com/donghyundannykim">GitHub</a></div>
+</aside>
+<main>
+  <section id="about" class="hero">
+    <div>
+      <p class="where">Danny Kim, Philadelphia</p>
+      <h1>I build forecasts that people can act on in time</h1>
+      <p class="intro">I led demand forecasting at Coupang Eats, worked as a data scientist at Mastercard, and started out in product at a California startup. Now I am at Wharton and the Lauder Institute, studying finance and AI for business.</p>
+      <ul class="chips"><li>Forecasting</li><li>Causal inference</li><li>Natural language processing</li><li>Product</li><li>Operations in Korea and Japan</li></ul>
+      <div class="btns"><a class="btn" href="#coupang">See the work</a><a class="btn alt" href="https://github.com/donghyundannykim">Open my GitHub</a></div>
+    </div>
+    <div class="glance">
+      <div><h2>Now</h2><p>MBA and MA, class of 2028<small>Wharton and the Lauder Institute</small></p></div>
+      <div><h2>Before</h2><p>Coupang Eats, Mastercard, FamePick<small>Forecasting, data science, product</small></p></div>
+      <div><h2>Trained in</h2><p>Computer science<small>M.S., Washington University in St. Louis</small></p></div>
+      <div><h2>Languages</h2><p>Korean and English<small>Intermediate Spanish, basic Chinese</small></p></div>
+      <div class="wide"><h2>Contact</h2><div class="mail"><a href="mailto:dannyk@wharton.upenn.edu">dannyk@wharton.upenn.edu</a><button type="button" id="copy">Copy</button></div></div>
+    </div>
+  </section>
+  <section id="coupang" class="job">
+    <header><span class="mark" aria-hidden="true">C</span>
+      <div><p class="sort">Food delivery, the largest platform in Korea</p><h2>Coupang Eats</h2><p>Led forecasting for Korea and started operations analytics in Japan. Named a top performer among 120+ employees in 2025.</p></div>
+      <p class="role"><strong>Senior Data Analyst, Forecast Analytics</strong><br>Seoul, 2024 to 2026</p></header>
+    <div class="tabs" role="tablist" aria-label="Coupang Eats projects"><button type="button" role="tab" id="tab-coupang-forecast" aria-controls="coupang-forecast">Demand forecasting</button><button type="button" role="tab" id="tab-coupang-japan" aria-controls="coupang-japan">Japan launch</button><button type="button" role="tab" id="tab-coupang-riders" aria-controls="coupang-riders">Rider program</button></div>
+      <article class="panel" id="coupang-forecast" role="tabpanel" aria-labelledby="tab-coupang-forecast">
+        <p class="kick">Forecasting</p>
+        <h3>Seeing a rider shortage before it happens</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>delivery cost per order</dt><dd><strong>−30%</strong></dd></div><div><dt>yearly demand growth supported</dt><dd><strong>200%</strong></dd></div><div><dt>patent applications filed</dt><dd><strong>5</strong></dd></div></dl><h4>What</h4><p>Built an end-to-end AI forecasting model for customer orders and rider supply in each region of Korea, and put it into delivery planning.</p><h4>Why</h4><p>Too few riders means late food, and too many means wasted cost. Bringing in more riders takes time, so planners need an early warning.</p><h4>How</h4><p>Combined recent orders with signals such as weather and local events, compared several models, and ran A/B tests region by region before the full rollout. I put speed ahead of small gains in accuracy, because a late forecast helps no one.</p></div>
+          <figure><figcaption>A warning before orders outgrow riders</figcaption><svg class="chart" data-chart="forecast" role="img" aria-label="Orders forecast to rise above rider supply in the next half hour"></svg><p class="note">Illustration with made-up numbers.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="coupang-japan" role="tabpanel" aria-labelledby="tab-coupang-japan">
+        <p class="kick">Market entry</p>
+        <h3>Opening a market with no order history</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>of Japan’s food delivery market within a year</dt><dd><strong>5%</strong></dd></div></dl><h4>What</h4><p>Led the expansion into Japan, including operations analytics and city launch planning.</p><h4>Why</h4><p>A forecast learns from past orders, and in a new country there are none.</p><h4>How</h4><p>Asked Japanese colleagues when and what people order, and built those patterns into the forecast. Worked directly with senior leadership to improve daily delivery operations.</p></div>
+          <figure><figcaption>Share of Japan’s food delivery market</figcaption><div class="dots" role="img" aria-label="100 dots, 5 of them filled"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="call">5 in every 100, within a year of the launch.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="coupang-riders" role="tabpanel" aria-labelledby="tab-coupang-riders">
+        <p class="kick">New program</p>
+        <h3>Growing rider supply through businesses</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>budget secured</dt><dd><strong>~$10M</strong></dd></div><div><dt>delivery rider supply in Japan</dt><dd><strong>+4%</strong></dd></div><div><dt>ahead of schedule</dt><dd><strong>3 months</strong></dd></div></dl><h4>What</h4><p>Pitched a business-to-business rider program for Japan and secured the budget to launch it.</p><h4>Why</h4><p>More orders only help if there are riders to deliver them.</p><h4>How</h4><p>Owned the localization of the operating plans, and worked with the legal, finance and policy teams to get the program running.</p></div>
+          <figure><figcaption>Rider supply target, plan against actual</figcaption><div class="gantt"><span>Plan</span><b class="plan"></b><span>Actual</span><b class="real"></b></div><p class="call">The supply target was reached three months early.</p>
+<ul class="who"><li><strong>Legal, finance and policy</strong> worked with me on the plan.</li><li><strong>Local operating plans</strong> were mine to adapt for Japan.</li></ul><p class="note">Bars are not to scale.</p></figure>
+        </div>
+      </article>
+  </section>
+  <section id="mastercard" class="job">
+    <header><span class="mark" aria-hidden="true">M</span>
+      <div><p class="sort">Payments and technology</p><h2>Mastercard</h2><p>Analytics projects that reached 1,000+ engineers across operations and product teams. Promoted a year early.</p></div>
+      <p class="role"><strong>Data Scientist, AI Operations</strong><br>St. Louis, 2022 to 2024</p></header>
+    <div class="tabs" role="tablist" aria-label="Mastercard projects"><button type="button" role="tab" id="tab-mastercard-incidents" aria-controls="mastercard-incidents">Misfiled incidents</button><button type="button" role="tab" id="tab-mastercard-energy" aria-controls="mastercard-energy">Data-center energy</button><button type="button" role="tab" id="tab-mastercard-alerts" aria-controls="mastercard-alerts">API alerts</button></div>
+      <article class="panel" id="mastercard-incidents" role="tabpanel" aria-labelledby="tab-mastercard-incidents">
+        <p class="kick">Natural language processing</p>
+        <h3>Finding the incidents nobody was looking at</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>reporting errors in a year</dt><dd><strong>−80%</strong></dd></div></dl><h4>What</h4><p>Used topic modeling to find IT incidents filed under the wrong category, then led the project that redefined the categories.</p><h4>Why</h4><p>Engineers watched only their own category, so a misfiled incident sat unseen.</p><h4>How</h4><p>Compared the topics in the text with the categories people had picked. Large mismatches showed where reporting broke down. I then used the same method on IT support tickets, and interviewed the people who handle them to learn why.</p></div>
+          <figure><figcaption>Where the text and the category disagree</figcaption><table class="matrix"><thead><tr><td></td><th scope="col">Network</th><th scope="col">Database</th><th scope="col">Login</th><th scope="col">Payments</th></tr></thead><tbody><tr><th scope="row">Network</th><td class="" style="--s:0.91">41</td><td class="" style="--s:0.07">3</td><td class="" style="--s:0.04">2</td><td class="" style="--s:0.09">4</td></tr><tr><th scope="row">Database</th><td class="" style="--s:0.11">5</td><td class="" style="--s:0.84">38</td><td class="" style="--s:0.07">3</td><td class="" style="--s:0.04">2</td></tr><tr><th scope="row">Login</th><td class="hot" style="--s:0.60">27</td><td class="" style="--s:0.09">4</td><td class="" style="--s:0.36">16</td><td class="" style="--s:0.07">3</td></tr><tr><th scope="row">Payments</th><td class="" style="--s:0.04">2</td><td class="" style="--s:0.07">3</td><td class="" style="--s:0.04">2</td><td class="" style="--s:1.00">45</td></tr></tbody></table><p class="axis">Rows: what the text is about. Columns: the category someone picked.</p><p class="call">27 login problems were filed under Network, where the login team would never see them.</p><p class="note">Illustration with made-up numbers.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="mastercard-energy" role="tabpanel" aria-labelledby="tab-mastercard-energy">
+        <p class="kick">Causal inference</p>
+        <h3>Cutting electricity use in the data centers</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>electricity in six months</dt><dd><strong>−4%</strong></dd></div><div><dt>gap per server between modes</dt><dd><strong>~40 W</strong></dd></div></dl><h4>What</h4><p>Built central data pipelines and the first dashboard for energy use across global data centers and servers, and a model that showed where to save.</p><h4>Why</h4><p>The company had a carbon goal but no usable data on its own electricity use.</p><h4>How</h4><p>Matched similar servers running in power-saving and high-performance modes, so the comparison was fair. Servers that did not need high performance were switched over.</p></div>
+          <figure><figcaption>Matched servers, by power mode</figcaption><svg class="chart" data-chart="pairs" role="img" aria-label="Five pairs of similar servers, each using about 40 watts less in power-saving mode"></svg><p class="note">Illustration with made-up numbers.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="mastercard-alerts" role="tabpanel" aria-labelledby="tab-mastercard-alerts">
+        <p class="kick">Anomaly detection</p>
+        <h3>Telling clients about trouble before their customers do</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>had an API problem that the alerts caught</dt><dd><strong>1 bank</strong></dd></div></dl><h4>What</h4><p>Built models that forecast transactions per second and API usage, and alert the client when traffic leaves the expected range.</p><h4>Why</h4><p>Clients of a payment-security service wanted to hear about problems first.</p><h4>How</h4><p>Worked with the card tokenization and AI product teams to turn the forecasts into alerts for clients.</p></div>
+          <figure><figcaption>Traffic against its expected range</figcaption><svg class="chart" data-chart="band" role="img" aria-label="API traffic dropping below its expected range, which triggers an alert"></svg><p class="note">Illustration with made-up numbers.</p></figure>
+        </div>
+      </article>
+  </section>
+  <section id="famepick" class="job">
+    <header><span class="mark" aria-hidden="true">F</span>
+      <div><p class="sort">Startup for creators and brands</p><h2>FamePick</h2><p>Ran product for a media-tech startup, from sign-up to investor deck.</p></div>
+      <p class="role"><strong>Product Manager</strong><br>Redwood City, 2020 to 2021</p></header>
+    <div class="tabs" role="tablist" aria-label="FamePick projects"><button type="button" role="tab" id="tab-famepick-launch" aria-controls="famepick-launch">Sign-up and launch</button><button type="button" role="tab" id="tab-famepick-round" aria-controls="famepick-round">Raising a round</button></div>
+      <article class="panel" id="famepick-launch" role="tabpanel" aria-labelledby="tab-famepick-launch">
+        <p class="kick">Product</p>
+        <h3>An easier sign-up and a new product</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>conversion</dt><dd><strong>+15%</strong></dd></div><div><dt>average session length</dt><dd><strong>+40%</strong></dd></div><div><dt>user retention</dt><dd><strong>+10%</strong></dd></div></dl><h4>What</h4><p>Led a cross-functional team that redesigned sign-up and launched LinkFolio, a tool for creators.</p><h4>How</h4><p>Analyzed customer data to decide what to fix first, and built the product roadmap from it.</p><h4>Result</h4><p>Sales rose 20% within three months.</p></div>
+          <figure><figcaption>Change after the redesign and launch</figcaption><svg class="chart" data-chart="lifts" role="img" aria-label="Session length up 40 percent, conversion up 15 percent, retention up 10 percent"></svg></figure>
+        </div>
+      </article>
+      <article class="panel" id="famepick-round" role="tabpanel" aria-labelledby="tab-famepick-round">
+        <p class="kick">Fundraising</p>
+        <h3>Making the case to investors</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>venture capital firms pitched</dt><dd><strong>10+</strong></dd></div><div><dt>follow-on round secured</dt><dd><strong>Series A</strong></dd></div></dl><h4>What</h4><p>Built the investor deck and go-to-market plan for a new product that helps creators earn money.</p><h4>How</h4><p>Supported the pitches alongside senior management.</p><h4>Result</h4><p>A leading firm backed a Series A follow-on round.</p></div>
+          <figure><figcaption>From pitch to round</figcaption><div class="vcs" role="img" aria-label="Ten pitches, one leading investor"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="call">More than ten venture capital firms heard the pitch. A leading one funded the round.</p></figure>
+        </div>
+      </article>
+  </section>
+  <section id="code" class="job">
+    <header><span class="mark" aria-hidden="true">{ }</span>
+      <div><p class="sort">Projects you can open and run</p><h2>Public code</h2><p>Work projects stay private, so these show how I work.</p></div>
+      <p class="role"><strong>Personal projects</strong><br>2023 to 2026</p></header>
+    <div class="tabs" role="tablist" aria-label="Public code projects"><button type="button" role="tab" id="tab-code-fraud" aria-controls="code-fraud">Fraud detection</button><button type="button" role="tab" id="tab-code-cases" aria-controls="code-cases">Seven business cases</button><button type="button" role="tab" id="tab-code-cracks" aria-controls="code-cracks">Crack inspection</button><button type="button" role="tab" id="tab-code-crypto" aria-controls="code-crypto">Crypto volatility</button><button type="button" role="tab" id="tab-code-delivery" aria-controls="code-delivery">Korean delivery data</button></div>
+      <article class="panel" id="code-fraud" role="tabpanel" aria-labelledby="tab-code-fraud">
+        <p class="kick">Machine learning</p>
+        <h3>Pricing the mistakes, not just counting them</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>cost of fraud</dt><dd><strong>−54%</strong></dd></div><div><dt>precision</dt><dd><strong>98%</strong></dd></div><div><dt>recall</dt><dd><strong>54%</strong></dd></div></dl><h4>What</h4><p>Predicts whether a new customer’s first order is fraud, from a public dataset.</p><h4>Why</h4><p>A missed fraud costs the price of the product and a false alarm about $8. Only 9% of orders are fraud, so accuracy says little.</p><h4>How</h4><p>Compared seven models on 24,000 orders they had not seen, and scored each by what its mistakes would cost.</p><p><a class="go" href="https://github.com/donghyundannykim/ecommerce-fraud-detection">See the code on GitHub</a></p></div>
+          <figure><figcaption>Cost of fraud on 24,000 orders</figcaption><svg class="chart" data-chart="fraud" role="img" aria-label="LightGBM costs 37,666 dollars against 82,574 for doing nothing"></svg><p class="note">Three other models did no better than doing nothing.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-cases" role="tabpanel" aria-labelledby="tab-code-cases">
+        <p class="kick">Data science</p>
+        <h3>Short problems, one script each</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>cases</dt><dd><strong>7</strong></dd></div><div><dt>data files to download</dt><dd><strong>0</strong></dd></div></dl><h4>What</h4><p>Seven common business questions, from pricing to churn, each answered with one script.</p><h4>Why</h4><p>The data behind my first versions cannot be shared, so all data here is made up. The results show whether a method works, and say nothing about a real company.</p><h4>How</h4><p>Every model is compared with a simple rule, such as copying rivals’ prices. Some lose, and the write-up says so.</p><p><a class="go" href="https://github.com/donghyundannykim/data-science-cases">See the code on GitHub</a></p></div>
+          <figure><figcaption>What each case found</figcaption><ul class="cases"><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/marketing_channels">Marketing channels</a><span>The better channel wins until a new member costs $22.54</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/customer_segments">Customer segments</a><span>The top grade made 54% of later payments</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/hotel_demand">Hotel demand</a><span>7% and 12% average miss, down from 18% and 24%</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/product_recommender">Product recommender</a><span>40% clicked one of five picks, against 28% for bestsellers</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/price_model">Price model</a><span>8% average miss, against 11.5% for copying rivals</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/course_dropout">Course dropout</a><span>70% of the riskiest fifth dropped out, against 41% overall</span></li><li><a href="https://github.com/donghyundannykim/data-science-cases/tree/main/ad_clicks">Ad clicks</a><span>Why 99% accuracy can mean nothing</span></li></ul></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-cracks" role="tabpanel" aria-labelledby="tab-code-cracks">
+        <p class="kick">Computer vision</p>
+        <h3>Measuring how a crack grows between visits</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>cracks found</dt><dd><strong>7 of 7</strong></dd></div><div><dt>false alarms</dt><dd><strong>0</strong></dd></div></dl><h4>What</h4><p>Finds cracks in video of a concrete wall, counts each once, measures it and compares two visits.</p><h4>Why</h4><p>Inspecting old structures by eye is slow, and it is hard to say how much a crack has grown.</p><h4>How</h4><p>Lines up the frames, lets them vote on every pixel, and measures what is left. I worked on this problem at a startup. This is a separate rebuild on a simulated wall.</p><p><a class="go" href="https://github.com/donghyundannykim/crack-inspection">See the code on GitHub</a></p></div>
+          <figure><figcaption>Second visit to a simulated wall</figcaption><div class="wall"><img src="wall-1.jpg" alt="First half of a simulated concrete wall with three cracks outlined and measured" width="1140" height="360"><img src="wall-2.jpg" alt="Second half of the wall with four cracks outlined, one of them new" width="1260" height="360"></div><p class="call">Orange cracks grew since the last visit. The red one is new.</p></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-crypto" role="tabpanel" aria-labelledby="tab-code-crypto">
+        <p class="kick">Time series</p>
+        <h3>How wild is Bitcoin, next to other coins?</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>Bitcoin’s yearly volatility</dt><dd><strong>45%</strong></dd></div><div><dt>median of 36 other coins</dt><dd><strong>79%</strong></dd></div></dl><h4>What</h4><p>Compares Bitcoin with 36 other large coins, and tests whether prices or volatility can be forecast.</p><h4>How</h4><p>Tested an ARIMA price forecast against assuming no change, and it did no better. A simple weighted average forecast volatility best.</p><h4>Result</h4><p>Checking the data against a second source showed that 7 of 50 price tickers pointed at the wrong coin.</p><p><a class="go" href="https://github.com/donghyundannykim/crypto-volatility">See the code on GitHub</a></p></div>
+          <figure><figcaption>Yearly volatility of 37 coins</figcaption><svg class="chart" data-chart="coins" role="img" aria-label="Bitcoin at 45 percent, among the calmest of 37 coins"></svg></figure>
+        </div>
+      </article>
+      <article class="panel" id="code-delivery" role="tabpanel" aria-labelledby="tab-code-delivery">
+        <p class="kick">Data cleaning</p>
+        <h3>Making a year of messy files agree</h3>
+        <div class="cols">
+          <div class="words"><dl class="nums"><div><dt>rows combined</dt><dd><strong>992,535</strong></dd></div><div><dt>of orders from 5 to 8 pm</dt><dd><strong>41%</strong></dd></div></dl><h4>What</h4><p>Combines a year of public Korean food-delivery data into one table.</p><h4>Why</h4><p>The files use different text encodings, and columns are renamed or missing depending on the month.</p><h4>How</h4><p>Detected how each file was saved, combined them, and mapped exactly where the format changed.</p><p><a class="go" href="https://github.com/donghyundannykim/korean_delivery">See the code on GitHub</a></p></div>
+          <figure><figcaption>Orders by hour, Busan, October 2022</figcaption><svg class="chart" data-chart="hours" role="img" aria-label="Orders peak between 5 and 8 pm"></svg></figure>
+        </div>
+      </article>
+  </section>
+  <section class="more" id="education">
+    <h2>Education and service</h2>
+    <ul>
+      <li><strong>The Wharton School and the Lauder Institute</strong><span>MBA in Finance and AI for Business, and MA in International Studies, 2026 to 2028. Lauder Fellowship.</span></li>
+      <li><strong>Washington University in St. Louis</strong><span>M.S. in Computer Science, 2020 to 2021, GPA 4.00. B.A. in Political Science and Accounting, cum laude.</span></li>
+      <li><strong>Republic of Korea Army and UN Mission in South Sudan</strong><span>Sergeant, intelligence staff and interpreter, 2015 to 2017. UN Medal.</span></li>
+      <li><strong>Microsoft TEALS</strong><span>Co-developed the curriculum and taught AP Computer Science at a high school in Illinois, 2022 to 2023.</span></li>
+    </ul>
+  </section>
+</main>
+<footer class="end">
+  <h2>Want to talk about a project?</h2>
+  <div class="btns"><a class="btn" href="mailto:dannyk@wharton.upenn.edu">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/dannykim0124">Find me on LinkedIn</a></div>
+</footer>
+<script>
+{
+const $$=(q,r=document)=>[...r.querySelectorAll(q)];
+// Tabs: one project at a time, arrow keys move between them.
+for(const list of $$('.tabs')){
+  const tabs=$$('button',list);
+  const pick=(t,focus)=>{for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on}
+    if(focus){t.focus();t.scrollIntoView({block:'nearest',inline:'center'})}};
+  tabs.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();pick(tabs[(i+d+tabs.length)%tabs.length],true)}}});
+  pick(tabs[0]);
+}
+// Side menu follows the page.
+const links=$$('.side nav a'),spots=links.map(a=>document.querySelector(a.hash));
+const follow=()=>{let k=0;spots.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});
+  links.forEach((a,i)=>{if(i===k){if(!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.offsetLeft-20})}}else a.removeAttribute('aria-current')})};
+addEventListener('scroll',follow,{passive:true});follow();
+const copy=document.getElementById('copy');
+copy.onclick=async()=>{try{await navigator.clipboard.writeText('dannyk@wharton.upenn.edu');copy.textContent='Copied'}catch{copy.textContent='Select it to copy'}setTimeout(()=>copy.textContent='Copy',2000)};
+
+// Charts, drawn at the size they are shown.
+const T=(x,y,s,o='')=>`<text x="${x}" y="${y}" ${o}>${s}</text>`,L=(a,b,c,d,o)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" ${o}/>`,path=(p,o)=>`<path d="M${p.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')}" ${o}/>`;
+const bars=(rows,max,left,fmt)=>(w,h)=>{const s=h/rows.length,b=Math.min(30,s*.58);return rows.map(([n,v,on],i)=>{const y=i*s+s/2,x=(w-left-64)*v/max;return T(0,y+4,n,on?'class="b"':'')+`<rect x="${left}" y="${y-b/2}" width="${x}" height="${b}" rx="4" fill="var(${on?'--teal':'--quiet'})"/>`+T(left+x+8,y+4,fmt(v),on?'class="b"':'')}).join('')};
+const past=[52,55,53,58,60,59,63,66,65,70],next=[70,78,88,99,107],riders=[64,65,65,67,68,68,70,71,72,74,76,77,79,80];
+const traffic=[50,53,49,52,55,58,54,57,60,58,61,59,56,58,31,24,27,52,55,53],mid=traffic.map((v,i)=>50+7*Math.sin(i/19*Math.PI)+1);
+const coins=[36.2,38,46.5,46.8,49.7,59.3,63,63.1,64.2,65.4,68.2,68.9,70.8,71.9,72.2,74,75,79.1,79.5,80.3,85.1,85.4,88.1,88.3,90.3,91.4,91.6,97.4,99.2,104.3,104.5,105.5,112.4,115.9,123.6,347.6];
+const hours=[.8,.3,.1,0,0,0,0,0,.4,1.2,3.1,7.3,7.6,5.7,4.1,3.8,5.9,12.8,16.3,11.5,7.6,5.6,3.9,2];
+const draw={
+  forecast(w,h){const x=i=>i*(w-4)/13+2,y=v=>h-30-(v-40)*(h-70)/75,f=next.map((v,i)=>[x(i+9),y(v)]),r=riders.map((v,i)=>[x(i),y(v)]);
+    const gap=[[x(10),y(78)],...f.slice(2),...r.slice(10).reverse()];
+    return path(gap,'fill="var(--warm)" opacity=".2"')+L(x(9),12,x(9),h-26,'stroke="var(--quiet)" stroke-dasharray="3 4"')+path(r,'fill="none" stroke="var(--quiet)" stroke-width="2.5"')+path(past.map((v,i)=>[x(i),y(v)]),'fill="none" stroke="var(--teal)" stroke-width="3"')+path(f,'fill="none" stroke="var(--teal)" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"')
+    +T(x(9),h-6,'Now','text-anchor="middle" class="b"')+T(2,h-6,'Earlier')+T(w-2,h-6,'Next','text-anchor="end"')+T(2,y(52)+24,'Orders','class="b"')+T(2,y(64)-12,'Riders available')+T(w-2,y(107)-14,'Shortage ahead','text-anchor="end" style="fill:var(--warm);font-weight:600"')},
+  pairs(w,h){const d=[[212,254],[238,276],[221,262],[251,289],[229,270]],x=v=>70+(v-200)*(w-86)/100,s=(h-54)/5;
+    return T(x(212),14,'Power-saving','text-anchor="middle" class="b"')+T(x(254),14,'High performance','text-anchor="'+(w<420?'start':'middle')+'"')+d.map(([a,b],i)=>{const y=40+i*s+4;return T(0,y+4,'Pair '+(i+1))+L(x(a),y,x(b),y,'stroke="var(--line)" stroke-width="5"')+`<circle cx="${x(a)}" cy="${y}" r="7" fill="var(--teal)"/><circle cx="${x(b)}" cy="${y}" r="7" fill="var(--quiet)"/>`+T((x(a)+x(b))/2,y-9,b-a+' W','text-anchor="middle"')}).join('')+T(w/2,h-2,'Power used by each server','text-anchor="middle"')},
+  band(w,h){const x=i=>i*(w-4)/19+2,y=v=>h-28-(v-15)*(h-56)/60,up=mid.map((v,i)=>[x(i),y(v+8)]),lo=mid.map((v,i)=>[x(i),y(v-8)]).reverse();
+    return path([...up,...lo],'fill="var(--wash)"')+path(traffic.map((v,i)=>[x(i),y(v)]),'fill="none" stroke="var(--teal)" stroke-width="2.5"')+`<circle cx="${x(14)}" cy="${y(31)}" r="7" fill="var(--warm)"/>`+T(x(14)-14,y(31)+5,'Alert sent','text-anchor="end" style="fill:var(--warm);font-weight:600"')+T(2,y(mid[1]+8)-10,'Expected range')+T(2,h-6,'Earlier')+T(w-2,h-6,'Now','text-anchor="end"')},
+  lifts:bars([['Session length',40,1],['Conversion',15,1],['Retention',10,1]],40,104,v=>'+'+v+'%'),
+  fraud:bars([['LightGBM',37666,1],['XGBoost',37753],['Random forest',37834],['Discriminant',78384],['Do nothing',82574]],82574,104,v=>'$'+v.toLocaleString('en-US')),
+  coins(w,h){const x=v=>4+v*(w-16)/360,m=h*.5;let used=[];
+    return coins.map(v=>{let k=0;while(used.some(([a,b])=>b===k&&Math.abs(a-x(v))<13))k=k>0?-k:1-k;used.push([x(v),k]);return `<circle cx="${x(v)}" cy="${m+k*13}" r="5.5" fill="var(--quiet)"/>`}).join('')+`<circle cx="${x(44.7)}" cy="${m}" r="8" fill="var(--teal)"/>`+L(x(44.7),m-12,x(44.7),44,'stroke="var(--teal)"')+T(x(44.7),36,'Bitcoin 45%','class="b"')+L(x(79.3),m+44,x(79.3),h-52,'stroke="var(--quiet)"')+T(x(79.3),h-38,'Median of the others 79%')+T(x(347.6),m-16,'Pepe 348%','text-anchor="end"')+[0,100,200,300].map(v=>T(x(v),h-4,v+'%',v?'text-anchor="middle"':'')).join('')},
+  hours(w,h){const s=w/24;return hours.map((v,i)=>{const on=i>16&&i<20,b=v*(h-60)/16.3;return `<rect x="${i*s+1}" y="${h-26-b}" width="${s-2}" height="${b}" rx="2" fill="var(${on?'--teal':'--quiet'})"/>`}).join('')+T(s*18.5,20,'41% of orders','text-anchor="middle" class="b"')+[[0,'12 am'],[6,'6 am'],[12,'12 pm'],[18,'6 pm']].map(([i,t])=>T(i*s+s/2,h-6,t,i?'text-anchor="middle"':'')).join('')}
+};
+const ro=new ResizeObserver(all=>{for(const {target:t} of all){const w=t.clientWidth,h=t.clientHeight;if(w)t.innerHTML=draw[t.dataset.chart](w,h)}});
+$$('.chart').forEach(c=>ro.observe(c));
+}
+</script>
+</body>
+</html>
